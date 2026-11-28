@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "source": "manual",
+  "observed_at": null,
+  "notes": "Populate only from checked Forever observations. No real orders are supplied in this template.",
+  "orders": [],
+  "recipe_unlocks": [],
+  "order_shape": {
+    "order_id": "local label",
+    "required_items": [{"item_id": 0, "quantity": 1}],
+    "favor_reward": null,
+    "available_until": null,
+    "reputation_requirement": null
+  }
+}

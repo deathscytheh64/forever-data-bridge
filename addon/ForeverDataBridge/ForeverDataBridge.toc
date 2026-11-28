@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Forever Data Bridge
+## Notes: Local, observational character snapshots for WoW Forever
+## Version: 1.0.3
+## SavedVariables: ForeverDataBridgeDB
+
+Core.lua

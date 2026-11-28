@@ -1,0 +1,10 @@
+data/*
+!data/reference/
+data/reference/*
+!data/reference/commerce.example.json
+!data/reference/vendor-prices.example.json
+config.json
+dist/
+__pycache__/
+*.pyc
+.DS_Store

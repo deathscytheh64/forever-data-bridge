@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "Forever combined export",
+  "required": [
+    "schema_version",
+    "source",
+    "observed_at",
+    "extracted_at",
+    "completeness",
+    "limitations",
+    "characters",
+    "markets",
+    "recipes",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "source": {
+      "type": "string"
+    },
+    "observed_at": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "extracted_at": {
+      "type": "integer"
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "partial",
+        "unavailable"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "$ref": "character.schema.json"
+      }
+    },
+    "markets": {
+      "type": "array",
+      "items": {
+        "$ref": "market.schema.json"
+      }
+    },
+    "recipes": {
+      "type": "array"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
