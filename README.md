@@ -1,6 +1,6 @@
 # Forever Data Bridge — alpha 1.0.3-alpha.1
 
-[Download the alpha ZIP and checksum](https://github.com/deathscytheh64/forever-data-bridge/releases/tag/v1.0.3-alpha.1). This repository is private; testers need repository access to download assets. Select `ForeverDataBridge-1.0.3-alpha.1.zip` under Assets.
+[Download the alpha ZIP and checksum](https://github.com/deathscytheh64/forever-data-bridge/releases/tag/v1.0.3-alpha.1). Downloads are public. Select `ForeverDataBridge-1.0.3-alpha.1.zip` under Assets.
 
 Turn your WoW Forever character's saved addon data into a local companion you can ask about in Codex or ChatGPT. This package includes addon **1.0.3** and a Python command line companion. It requires Python **3.9 or newer**; it is not a standalone desktop app.
 
